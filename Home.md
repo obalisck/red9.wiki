@@ -1,0 +1,3 @@
+Welcome to the red9 wiki!
+
+Here is the Chinese translation someone else done: [Red9 Chinese](https://www.google.com.tw/search?q=red9+studio+language+pack+chinese&espv=2&biw=1745&bih=977&tbm=isch&source=lnms&sa=X&ei=kS3cVKGQK-fQmAXm3ILQBg&ved=0CAcQ_AUoAg#imgdii=_&imgrc=9ETe4Pg4UNGDTM%253A%3B0Uw-QzNshPFZkM%3Bhttp%253A%252F%252F1.bp.blogspot.com%252F-yyIzClVFzUQ%252FUrKvyhxTy3I%252FAAAAAAAAAMY%252Fv--Wd-1jLYs%252Fs1600%252F1.JPG%3Bhttp%253A%252F%252Fred9-consultancy.blogspot.com%252F2013%252F12%252Fred9-language-packs.html%3B1492%3B785)
